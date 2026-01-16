@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run build:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm start)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(npm run)",
+      "Bash(npm run typecheck)",
+      "Bash(curl:*)",
+      "Bash(timeout:*)",
+      "Bash(npm install)",
+      "Bash(node:*)",
+      "Bash(tasklist:*)",
+      "Bash(npm install:*)",
+      "Bash(echo:*)",
+      "Bash(dir:*)",
+      "Bash(npm --version)",
+      "Bash(set:*)",
+      "Bash(cmd:*)",
+      "Bash(cross-env-shell:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
